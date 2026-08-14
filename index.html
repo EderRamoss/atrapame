@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>ATRÁPAME</title>
+	<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+		<header class="topbar">
+			<div class="title-wrap">
+				<h1 class="game-title">🎯 ATRÁPAME</h1>
+				<p class="subtitle">¡Toca todos los círculos que puedas!</p>
+			</div>
+
+			<div class="score-row">
+				<div class="stat-card">
+					<div class="label">🎯 Puntos</div>
+					<div class="value" id="score">0</div>
+				</div>
+				<div class="stat-card">
+					<div class="label">⏱ Tiempo</div>
+					<div class="value"><span id="time">30</span>s</div>
+				</div>
+				<div class="stat-card">
+					<div class="label">🏆 Récord</div>
+					<div class="value" id="record">0</div>
+				</div>
+			</div>
+		</header>
+
+	<main>
+		<div class="controls">
+			<button id="playBtn" class="play-btn">▶ JUGAR</button>
+		</div>
+
+		<div id="gameArea" class="game-area" aria-label="Área de juego">
+			<div id="targets" class="targets"></div>
+		</div>
+	</main>
+
+		<div id="resultScreen" class="overlay hidden" role="dialog" aria-modal="true">
+			<div class="result-card big">
+				<h2 class="result-title">🏁 ¡TIEMPO TERMINADO!</h2>
+				<div class="result-body">
+					<div class="result-score">Tu puntuación <div class="score-number" id="finalScore">0</div></div>
+					<div class="result-record">🏆 Récord: <span id="finalRecord">0</span></div>
+				</div>
+				<div class="result-actions">
+					<div id="newRecordBadge" class="new-record hidden">🎉 ¡NUEVO RÉCORD!</div>
+					<button id="restartBtn" class="play-btn">🔄 JUGAR DE NUEVO</button>
+				</div>
+			</div>
+		</div>
+
+	<script src="script.js" defer></script>
+</body>
+</html>
+
